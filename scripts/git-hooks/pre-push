@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
-# Pre-push gate: run the Cypress canary against cc.dev before
-# pushing to main. Nonzero exit blocks the push so a broken staging
-# state can't escalate into a prod Deploy.
+# Pre-push gate: run the Cypress canary before pushing to main.
+# Nonzero exit blocks the push so a broken staging state can't
+# escalate into a prod Deploy.
+#
+# Set CYPRESS_BASE_URL to choose the target. There is no default —
+# the old staging environment is gone, and an unset value skips the
+# canary rather than aiming it somewhere unintended.
 #
 # Activate with: make install-hooks
 # Bypass once:   CC_SKIP_CANARY=1 git push
@@ -33,7 +37,13 @@ if [ ! -f "$repo_root/e2e/package.json" ]; then
   exit 0
 fi
 
-base_url="${CYPRESS_BASE_URL:-https://careercaddy.dev}"
+base_url="${CYPRESS_BASE_URL:-}"
+if [ -z "$base_url" ]; then
+  echo "[pre-push] CYPRESS_BASE_URL is unset — skipping canary."
+  echo "[pre-push] There is no standing staging environment. Set CYPRESS_BASE_URL"
+  echo "[pre-push] to the target you want the canary to hit."
+  exit 0
+fi
 echo "[pre-push] Running Cypress canary against $base_url ..."
 
 cd "$repo_root/e2e"
