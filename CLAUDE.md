@@ -20,11 +20,10 @@ The maintainers drive this repo with two extra surfaces. **Neither is required
 to build, test, or contribute**, and nothing in this repo should depend on
 them. If you find a doc that only makes sense with them, that doc is wrong.
 
-- **PACA board** — planned and in-flight work, at
-  [plans.careercaddy.dev](https://plans.careercaddy.dev). Ticket ids (`CC-123`,
-  `CCEXT-26`, `BACK-…`) appear throughout commits and comments as context.
-  Public read access is being rolled out; until it lands you may hit a login.
-  Platform project `438e9c51-1c71-4cad-b597-8356b0b600ec` (prefix `CC`);
+- **PACA board** — planned and in-flight work, reached through the
+  maintainers' private `paca` MCP. Ticket ids (`CC-123`, `CCEXT-26`, `BACK-…`)
+  appear throughout commits and comments as context. The board has no public
+  URL. Platform project `438e9c51-1c71-4cad-b597-8356b0b600ec` (prefix `CC`);
   extension work is `CCEXT`. One ticket = one active worker.
 - **claudex MCP** — the maintainers' private agent-memory service, holding
   operational state across sessions (what's deployed, what broke last time).

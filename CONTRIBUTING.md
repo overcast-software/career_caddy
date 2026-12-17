@@ -180,12 +180,11 @@ Never commit `.env` files or secrets.
 conventions and gotchas for that surface. If you find something that isn't
 written down, that's a bug in the docs — please say so, or send a patch.
 
-**On the project board.** Planned and in-flight work lives on a board at
-[plans.careercaddy.dev](https://plans.careercaddy.dev), referenced throughout
-the docs and commit messages by ticket ids like `CC-123` or `CCEXT-26`. It is
-being opened up for public read access — if it still asks you to log in, that
-rollout hasn't landed yet. Nothing in this repo should *require* it: a ticket
-id in a commit is context, not a prerequisite.
+**On the project board.** Planned and in-flight work lives on a private
+maintainer board, referenced throughout the docs and commit messages by ticket
+ids like `CC-123` or `CCEXT-26`. The board has no public URL. Nothing in this
+repo should *require* it: a ticket id in a commit is context, not a
+prerequisite.
 
 The maintainers also run a private memory service for their own agent
 workflow, which you'll see mentioned in some `CLAUDE.md` files. **You don't

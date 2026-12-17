@@ -11,8 +11,7 @@ toolkit — built as a git-submodule monorepo.
 > scoring, cover letters, summaries, answer drafting, chat — uses it as foundational prompt
 > context. Better Career Data means better output everywhere.
 
-**Live:** [careercaddy.online](https://careercaddy.online) · **In-app docs:** `/docs` ·
-**Project board:** [plans.careercaddy.dev](https://plans.careercaddy.dev)
+**Live:** [careercaddy.online](https://careercaddy.online) · **In-app docs:** `/docs`
 
 ---
 
@@ -294,11 +293,10 @@ surface.
 
 ## Project planning
 
-Roadmap, epics, and in-flight work are tracked on a project board at
-**[plans.careercaddy.dev](https://plans.careercaddy.dev)**. Ticket ids like
-`CC-123` and `CCEXT-26` appear throughout commits and code comments. Public
-read access is being rolled out — if it still asks you to sign in, that hasn't
-landed yet; nothing in the repo requires the board.
+Roadmap, epics, and in-flight work are tracked on a private maintainer board.
+Ticket ids like `CC-123` and `CCEXT-26` appear throughout commits and code
+comments. The board is not public and nothing in this repo requires it — a
+ticket id is context, not a prerequisite.
 
 ## Troubleshooting
 
